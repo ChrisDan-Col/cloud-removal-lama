@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# LaMa model checkpoints (large files — download separately)
+# Place pre-trained LaMa checkpoint at the path specified in predict.py
+
+# ADE20k model weights (already included, track as needed)
+# ade20k/
+
+# Dataset and inference I/O (large files)
+data/
+indir/
+outdir/
+output/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
